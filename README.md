@@ -9,6 +9,12 @@
   Turn the glowing Apple logo on PROLED XDR MacBook Pro into a dying vintage fluorescent tube — complete with real-time 50Hz ballast audio &amp; physical lid-slap detection.
 </p>
 
+<p align="center">
+  <img src="assets/demo.gif" width="440" alt="LogoTube Real Demo — Physical Lid Slap" />
+  <br/>
+  <sub>实拍演示：灯管熄火 → 用手拍一下屏幕边框瞬间拍亮 → 手刚拿开又灭了 😂（实机带同步 50Hz 镇流器嗡鸣与启辉器打火音效）</sub>
+</p>
+
 ---
 
 ## 特性 / Features
